@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+      }
+      .box1 {
+        background-color: hsl(31, 77%, 52%);
+        color: white;
+        border-bottom-left-radius: 10px;
+        border-top-left-radius: 10px;
+        padding: 25px;
+      }
+      .box2 {
+        background-color: hsl(184, 100%, 22%);
+        color: white;
+        padding: 25px;
+      }
+      .box3 {
+        background-color: hsl(179, 100%, 13%);
+        color: white;
+        border-bottom-right-radius: 10px;
+        border-top-right-radius: 10px;
+        padding: 25px;
+      }
+      p {
+        font-size: 13px;
+        opacity: 0.6;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+      button {
+        padding: 7px;
+        border-radius: 19px;
+
+        color: white;
+        margin-top: 30px;
+        padding-left: 10px;
+      }
+      h2 {
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 10px;
+      }
+      img {
+        padding-left: 10px;
+        width: 50px;
+      }
+      /* Responsive styles */
+      @media (max-width: 900px) {
+        .container {
+          flex-direction: column;
+          width: 90vw;
+          max-width: 400px;
+        }
+        .box1,
+        .box2,
+        .box3 {
+          border-radius: 0;
+          border-bottom-left-radius: 10px;
+          border-bottom-right-radius: 10px;
+          border-top-left-radius: 10px;
+          border-top-right-radius: 10px;
+          margin-bottom: 15px;
+        }
+        .box1 {
+          border-bottom-left-radius: 10px;
+          border-top-left-radius: 10px;
+        }
+        .box3 {
+          border-bottom-right-radius: 10px;
+          border-top-right-radius: 10px;
+        }
+        button {
+          width: 100%;
+        }
+      }
+      @media (max-width: 600px) {
+        body {
+          height: auto;
+          padding: 20px 0;
+        }
+        .container {
+          width: 100vw;
+          max-width: 95vw;
+        }
+        img {
+          width: 40px;
+        }
+        h2,
+        p {
+          padding-left: 0;
+          padding-right: 0;
+        }
+        button {
+          font-size: 14px;
+        }
+      }
+      .btn1 {
+        background-color: hsl(31, 77%, 52%);
+        border-color: white;
+      }
+      .btn2 {
+        background-color: hsl(184, 100%, 22%);
+        border-color: white;
+      }
+      .btn3 {
+        background-color: hsl(179, 100%, 13%);
+        border-color: white;
+      }
+      button:hover {
+        background-color: white;
+        color: black;
+      }
+    </style>
+    <div class="container">
+      <div class="box1">
+        <img src="images/icon-sedans.svg" />
+        <h2>SEDANS</h2>
+        <p>
+          Choose a sedan for its <br />affordability and excellent<br />
+          fuel economy. Ideal for<br />
+          cruising in the city or on<br />
+          your next road trip.
+        </p>
+        <button class="btn1">Learn More</button>
+      </div>
+      <div class="box2">
+        <img src="images/icon-suvs.svg" />
+        <h2>SUVS</h2>
+        <p>
+          Take an SUV for its spacious <br />interior, power, and
+          <br />versatility. Perfect for your<br />
+          next family vacation and <br />off-road adventures.
+        </p>
+        <button class="btn2">Learn More</button>
+      </div>
+      <div class="box3">
+        <img src="images/icon-luxury.svg" />
+        <h2>Luxury</h2>
+        <p>
+          Cruise in the best car brands <br />without the bloated prices.<br />
+          Enjoy the enhanced comfort<br />
+          of a luxury rental and arrive<br />
+          in style.
+        </p>
+        <button class="btn3">Learn More</button>
+      </div>
+    </div>
+  </body>
+</html>
